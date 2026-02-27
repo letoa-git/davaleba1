@@ -1,0 +1,38 @@
+body {
+    background-color: blueviolet;
+}
+
+.fonti {
+  font-family: 'Courier New', monospace;
+}
+
+.textbox {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%; 
+   background-color: rgba(231, 252, 3, 0.948);
+}
+
+.texti {
+    color: rgb(0, 166, 227);
+        text-align: center;
+}
+
+.linki {
+    color: rgb(250, 0, 0);
+    text-decoration: none;
+}
+.linki:hover {color: rgb(4, 236, 16);
+text-decoration: underline;
+
+}
+
+
+.triali {
+  position: absolute;   
+  top: 400px;          
+  left: 400px;       
+  transform: rotate(180deg); 
+  transform-origin: center;
+ 
+}
